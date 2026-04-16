@@ -1,0 +1,16 @@
+{
+  "buildCommand": "npm run build",
+  "devCommand": "vite --host",
+  "outputDirectory": "dist",
+  "env": [
+    "DATABASE_URL",
+    "FACEBOOK_GRAPH_API_VERSION",
+    "FACEBOOK_WEBHOOK_VERIFY_TOKEN",
+    "FACEBOOK_WEBHOOK_SECRET"
+  ],
+  "functions": {
+    "api/**/*.ts": {
+      "runtime": "nodejs20.x"
+    }
+  }
+}
